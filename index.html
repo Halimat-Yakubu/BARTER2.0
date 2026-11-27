@@ -1,0 +1,376 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Barter: trade skills, not money</title>
+    <meta
+      name="description"
+      content="A community marketplace where freelancers and students swap skills directly, backed by clear written trade contracts and zero course fees."
+    />
+    <meta property="og:title" content="Barter — Trade Skills, Not Money" />
+    <meta
+      property="og:description"
+      content="A community marketplace where freelancers and students swap skills directly, backed by clear written trade contracts and zero course fees."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700&family=Science+Gothic:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./app.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="wrap nav">
+        <a class="logo" href="#top">Barter</a>
+        <ul aria-label="Primary">
+          <li><a href="#how">How it works</a></li>
+          <li><a href="#market">Marketplace</a></li>
+          <li><a href="#categories">Categories</a></li>
+        </ul>
+        <div class="nav-cta" id="nav-cta">
+          <button
+            type="button"
+            id="theme-toggle"
+            class="btn btn-theme"
+            aria-label="Switch to light mode"
+            title="Switch to light mode"
+          ></button>
+          <button
+            type="button"
+            id="mobile-menu-btn"
+            class="btn btn-theme nav-menu-btn"
+            aria-expanded="false"
+            aria-controls="mobile-nav-drawer"
+            aria-label="Open navigation menu"
+          ></button>
+        </div>
+      </div>
+
+      <nav id="mobile-nav-drawer" class="mobile-drawer hidden" aria-label="Mobile navigation">
+        <a href="#how">How it works</a>
+        <a href="#market">Marketplace</a>
+        <a href="#categories">Categories</a>
+        <div id="mobile-drawer-auth" class="mobile-drawer-divider"></div>
+      </nav>
+    </header>
+
+    <main id="top">
+      <!-- Hero Section -->
+      <div class="hero">
+        <div class="wrap hero-grid">
+          <div class="fade-up" data-immediate="true">
+            <h1>Trade the skills you have for the skills you need.</h1>
+            <p class="lead">
+              Barter is a community where freelancers and students swap their know-how. No course
+              fees, no invoices. Just a fair trade, agreed in writing.
+            </p>
+            <div class="hero-actions">
+              <button type="button" class="btn btn-primary" data-open-trade="true">
+                Make a Barter
+              </button>
+              <a class="btn btn-ghost" href="#how">See how it works</a>
+            </div>
+            <p class="hero-note">
+              Free to join. Every trade is backed by a written contract.
+            </p>
+          </div>
+
+          <div class="fade-up interactive-card" data-immediate="true" style="--fade-delay: 100ms">
+            <div class="trade" aria-label="Example trade">
+              <div class="trade-head">
+                <span>Example trade</span>
+                <span class="trade-status">
+                  <svg
+                    width="16"
+                    height="16"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <circle cx="12" cy="12" r="10" />
+                    <path d="m9 12 2 2 4-4" />
+                  </svg>
+                  Agreed
+                </span>
+              </div>
+              <div class="trade-side">
+                <small>You offer</small>
+                <strong>Freelance writing: 5 articles</strong>
+              </div>
+              <div class="swap" aria-hidden="true">
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="m21 16-4 4-4-4" />
+                  <path d="M17 20V4" />
+                  <path d="m3 8 4-4 4 4" />
+                  <path d="M7 4v16" />
+                </svg>
+              </div>
+              <div class="trade-side">
+                <small>You get</small>
+                <strong>1-on-1 Python training: 10 hours</strong>
+              </div>
+              <p class="terms">
+                <b>Cost to you: $0.</b> Both sides confirm completion, then rate each other.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Second Screen: Story Grid -->
+      <section class="band alt secondscreen" aria-labelledby="why">
+        <div class="wrap story-grid" id="story-grid">
+          <div class="long fade-up">
+            <h2 id="why">Your Brain is Your New Bank Account.</h2>
+            <p>
+              Ambition shouldn’t have a price tag. You have valuable skills. They want them. You
+              want <em>their</em> skills. We just make the introduction.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Third Screen: Marketplace -->
+      <section id="market" aria-label="Marketplace">
+        <div class="mk-wrap">
+          <div class="scrollpart" id="market-scrollpart"></div>
+
+          <nav id="sidebar" aria-label="Marketplace listings">
+            <div class="sidebar-links" id="sidebar-links"></div>
+            <div class="sidebar-help">
+              <h3 class="need">Need a hand?</h3>
+              <p class="chat">
+                <button type="button" data-info-modal="chat">Chat with us</button>
+              </p>
+            </div>
+          </nav>
+        </div>
+      </section>
+
+      <!-- Fourth Screen: Four Steps -->
+      <section class="band alt" id="how" aria-labelledby="hw">
+        <div class="wrap">
+          <div class="sec-head fade-up">
+            <h2 id="hw">From skill to skill in four steps</h2>
+          </div>
+          <div class="steps" id="how-steps"></div>
+        </div>
+      </section>
+
+      <!-- Fifth Screen: Interactive Category Explorer -->
+      <section class="band" id="categories" aria-labelledby="ct">
+        <div class="wrap">
+          <div class="cat-header fade-up">
+            <div class="sec-head sec-head-inline">
+              <h2 id="ct">Explore by category</h2>
+              <p>Filter open skill swaps by discipline or search for a specific capability.</p>
+            </div>
+            <div class="cat-search-wrap">
+              <span class="cat-search-icon" aria-hidden="true">
+                <svg
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <circle cx="11" cy="11" r="8" />
+                  <path d="m21 21-4.3-4.3" />
+                </svg>
+              </span>
+              <input
+                type="search"
+                id="category-search"
+                class="cat-search-input"
+                placeholder="Search Python, Figma, Excel..."
+                aria-label="Search skill listings"
+              />
+            </div>
+          </div>
+
+          <div class="fade-up" style="--fade-delay: 60ms">
+            <div class="cats" id="category-tabs" role="tablist" aria-label="Skill categories"></div>
+          </div>
+
+          <div class="cat-grid" id="category-grid"></div>
+        </div>
+      </section>
+
+      <!-- Bottom CTA -->
+      <div class="wrap">
+        <div class="fade-up interactive-card">
+          <div class="cta">
+            <h2>Ready to trade your first skill?</h2>
+            <p>Create a profile in minutes and start learning without paying for it.</p>
+            <button type="button" class="btn" data-open-trade="true">Get started</button>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="wrap fade-up">
+        <div class="foot">
+          <div>
+            <a class="logo" href="#top">Barter</a>
+            <p class="foot-tagline">Get product updates by email once a week.</p>
+            <form class="news" id="newsletter-form" novalidate>
+              <input
+                type="email"
+                id="newsletter-email"
+                placeholder="Email address"
+                aria-label="Email address"
+              />
+              <button type="submit" class="btn btn-primary">Subscribe</button>
+            </form>
+            <p id="newsletter-msg" class="news-msg hidden" role="status"></p>
+          </div>
+
+          <div>
+            <h4>Product</h4>
+            <ul>
+              <li><a href="#how">How it works</a></li>
+              <li><a href="#market">Marketplace</a></li>
+              <li><a href="#categories">Categories</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h4>Company</h4>
+            <ul>
+              <li>
+                <button type="button" class="foot-link" data-info-modal="about">About</button>
+              </li>
+              <li>
+                <button type="button" class="foot-link" data-info-modal="contact">Contact</button>
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <h4>Support</h4>
+            <ul>
+              <li>
+                <button type="button" class="foot-link" data-info-modal="faqs">FAQs</button>
+              </li>
+              <li>
+                <button type="button" class="foot-link" data-info-modal="contracts">
+                  Trade contracts
+                </button>
+              </li>
+              <li>
+                <button type="button" class="foot-link" data-info-modal="chat">
+                  Chat with us
+                </button>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="legal">
+          <p>© 2025 Barter, Inc. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Trade Composer Modal -->
+    <div
+      id="trade-modal"
+      class="modal-backdrop hidden"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="trade-modal-title"
+    >
+      <div class="modal-panel">
+        <div class="modal-head">
+          <div>
+            <h2 id="trade-modal-title">Make a Barter</h2>
+            <p class="modal-sub">Set exact deliverables in writing. Cost to both sides: $0.</p>
+          </div>
+          <button
+            type="button"
+            class="modal-close"
+            data-close-modal="trade-modal"
+            aria-label="Close trade modal"
+          >
+            <svg
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M18 6 6 18" />
+              <path d="m6 6 12 12" />
+            </svg>
+          </button>
+        </div>
+        <div id="trade-modal-body"></div>
+      </div>
+    </div>
+
+    <!-- Info Modal -->
+    <div
+      id="info-modal"
+      class="modal-backdrop hidden"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="info-modal-title"
+    >
+      <div class="modal-panel modal-panel--sm">
+        <div class="modal-head">
+          <h2 id="info-modal-title">Barter</h2>
+          <button
+            type="button"
+            class="modal-close"
+            data-close-modal="info-modal"
+            aria-label="Close dialog"
+          >
+            <svg
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M18 6 6 18" />
+              <path d="m6 6 12 12" />
+            </svg>
+          </button>
+        </div>
+        <div id="info-modal-body"></div>
+      </div>
+    </div>
+  </body>
+</html>

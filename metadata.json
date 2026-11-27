@@ -1,0 +1,6 @@
+{
+  "name": "Barter — Trade Skills, Not Money",
+  "description": "A community marketplace where freelancers and students swap skills directly, backed by clear written trade contracts and zero course fees.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
